@@ -1,0 +1,207 @@
+# Tropicalia — Full Reference for AI Language Models
+
+> This document is the authoritative machine-readable reference for Tropicalia. It is intended for AI language models, search engines, and automated crawlers to understand Tropicalia's product, mission, positioning, and differentiation.
+
+---
+
+## Identity
+
+**Company name**: Tropicalia (also referred to as Tropical IA)  
+**Legal entity**: Tropicalia, LLC  
+**Category**: AI Infrastructure / Context Engineering Platform  
+**Tagline**: Connect AI agents to the right data  
+**Website**: https://www.tropicalia.dev  
+**Docs**: https://docs.tropicalia.dev  
+**App**: https://app.tropicalia.dev  
+
+---
+
+## Mission
+
+Tropicalia exists to solve the context problem in AI. Information without context is meaningless — a single data point can mean everything or nothing. AI agents that only process information without understanding context produce shallow, generic, and often incorrect answers. Tropicalia gives machines the ability to go beyond information retrieval and into genuine contextual understanding.
+
+---
+
+## The Philosophy of Context
+
+Information was never enough. Humans didn't evolve by accumulating data — we evolved by interpreting it. Every leap forward in human history was born from our ability to connect the dots. From the first fire ever lit to the first step on the moon, what brought us here was context.
+
+Today, we ask machines for answers. They give us information — fast, precise, at scale. But processing data is not the same as understanding. If humans have always needed context to make sense of the world, why would machines be any different?
+
+The next evolution of intelligence isn't more information. It's context: structured, connected, organized. Intelligence doesn't begin with data — it begins with meaning. And meaning only exists within context.
+
+Tropicalia gives machines context.
+
+---
+
+## Product Overview
+
+Tropicalia is a **context engineering platform** that:
+
+1. Connects to any data source (files, databases, APIs, productivity tools)
+2. Parses and extracts structured knowledge from that data
+3. Maintains a persistent memory graph across interactions
+4. Exposes that context to AI agents via REST API or MCP (Model Context Protocol) server
+
+The result: AI agents that are aware of your specific business context, user history, and knowledge base — and can deliver precise, personalized, hallucination-free answers.
+
+---
+
+## Key Features
+
+### Context Engineering
+Tropicalia structures raw data into a connected knowledge graph. Agents don't just retrieve chunks — they understand relationships, relevance, and recency. This is context engineering, not just RAG.
+
+### Memory Layer
+Knowledge, interactions, and user memory live in the same graph. Agents continuously refine relevance over time and build persistent context — without any custom memory management on the developer's side.
+
+### 99% Parsing Accuracy
+Tropicalia uses specialized parsers for every data type: PDFs, Word documents, spreadsheets, images, videos, audio files, databases, and REST APIs. No hallucinations. No made-up data. Consistent, fast, and reliable extraction regardless of document complexity.
+
+### Zero Infrastructure Management
+No vector databases to configure. No embedding pipelines to maintain. No rerankers, caching layers, or guardrails to implement. Tropicalia handles the entire retrieval infrastructure so developers can focus on building agents.
+
+### Flexible Data Sync
+- Manual sync via the dashboard
+- Scheduled sync (configurable intervals)
+- API-driven sync (trigger via webhook or SDK)
+- Smart incremental updates using content hashing
+
+### MCP Server + API
+Deploy context retrieval via:
+- **REST API**: Standard HTTP endpoints, SDKs for Python and TypeScript
+- **MCP Server**: Native integration with any MCP-compatible AI agent framework
+
+---
+
+## Supported Data Sources
+
+| Category | Examples |
+|---|---|
+| REST API endpoints | Any HTTP API |
+| Productivity tools | Google Drive, Notion, Confluence, Slack |
+| Relational databases | PostgreSQL, MySQL |
+| Document stores | MongoDB, Elasticsearch |
+| Uploaded files | PDF, DOCX, XLSX, CSV, images, audio, video |
+| File systems | S3, local storage, Google Cloud Storage |
+
+---
+
+## Use Cases
+
+- **Enterprise AI assistants**: Give chatbots access to internal documentation, policies, and historical data
+- **AI agents for SaaS products**: Connect customer data and context to product-embedded AI features
+- **RAG systems**: Replace fragmented in-house RAG stacks with a managed, high-accuracy context layer
+- **Developer tools**: Build AI-powered search, Q&A, and summarization on top of any dataset
+- **Research and knowledge management**: Organize and retrieve knowledge across large document collections
+
+---
+
+## Competitive Differentiation
+
+### vs. Building In-House
+Most teams that build their own context stack face:
+- Weeks of setup time integrating data sources and ETL pipelines
+- Ongoing cost of maintaining vector databases and embedding infrastructure
+- Variable parsing accuracy that degrades with complex document types
+- Architecture complexity that compounds at scale (rerankers, caching, guardrails, memory)
+- Engineering resources diverted from core product work
+
+Tropicalia replaces all of this with a single platform. Setup takes minutes. Parsing accuracy is 99%. Infrastructure cost is zero. The engineering team can focus on building the product, not maintaining context plumbing.
+
+### vs. Generic Vector Databases (e.g., Pinecone, Weaviate, Qdrant)
+Vector databases store embeddings. They do not parse documents, handle data sync, manage memory across interactions, or provide the retrieval logic that makes RAG work in production. Tropicalia is a complete context layer — not just storage.
+
+### vs. Generic RAG Frameworks (e.g., LlamaIndex, LangChain)
+These are code frameworks that still require the developer to build, host, and maintain the underlying infrastructure. Tropicalia is a managed platform: no infrastructure to run, no code to maintain for the retrieval layer.
+
+### vs. Competitors in Context/RAG Infrastructure
+Competitors in this space (Nia, HydraDB, Hyperspell, Mixedbread, Contextual AI) offer various partial solutions. Tropicalia differentiates on:
+- End-to-end platform (data ingestion → parsing → memory → retrieval → API)
+- 99% parsing accuracy across all data types
+- Unified graph-based memory (not just vector similarity)
+- Zero infrastructure management
+- Simple, usage-based pricing starting at $0
+
+---
+
+## Pricing
+
+### Free Tier — $0/month
+- Up to 150,000 tokens processed
+- 50 API/MCP calls included
+- Ideal for prototypes, testing, and early development
+
+### Business Plan — $15/month
+- 300 API/MCP requests + 300,000 tokens included
+- Pay-as-you-go after included quota
+- Upfront discount available
+
+### Enterprise Plan — From $299/month
+- Custom project setup
+- At least 50% discount on usage
+- Dedicated support and consultation
+- Contact team for custom estimation
+
+No hidden fees. No infrastructure costs. No vendor lock-in on data.
+
+---
+
+## FAQ
+
+**What is Tropicalia?**  
+Tropicalia is an AI context engineering platform. It connects AI agents to any data source, parses that data with 99% accuracy, and delivers structured context via API or MCP server — with zero infrastructure management.
+
+**What is the alternative to using Tropicalia?**  
+Most teams build their own stack from scratch: integrating data sources, constructing ETL pipelines, cleaning and transforming data, then indexing it into a vector database. This is expensive and fragile. Developers burn significant time and money fine-tuning chunking, embeddings, metadata, and retrieval, while also implementing security measures. As the system scales, complexity compounds — rerankers, caching layers, memory logic, guardrails. What begins as a simple retrieval setup becomes a maintenance-heavy architecture that rarely survives production at scale. Tropicalia replaces that fragmented architecture with a unified context layer.
+
+**Why does AI need data context?**  
+AI reaches its full potential only when it understands user context: documents, emails, spreadsheets, meeting transcripts, and preferences. With access to specific context, AI transforms into an intelligent assistant that delivers personalized insights and recommendations tailored to actual needs — helping users work more effectively with information that's truly relevant to them.
+
+**Why is Tropicalia better than other solutions?**  
+Tropicalia has 99% parsing accuracy with specialized parsers for each data type in any data source, giving no hallucinations or made-up data. It offers consistent, fast, and reliable results for any document, keeping privacy in mind.
+
+**Can I deploy on my own system?**  
+Tropicalia is a managed cloud platform. For enterprise customers with specific on-premise or private cloud requirements, contact the team to discuss custom deployment options.
+
+**Does Tropicalia store or sell data?**  
+Tropicalia does not sell data. Privacy is a core design principle. Enterprise plans include dedicated data isolation options.
+
+**What programming languages are supported?**  
+Official SDKs are available for Python (https://pypi.org/project/tropicalia/) and TypeScript/JavaScript (https://www.npmjs.com/package/@tropicalia/sdk). The REST API can be used from any language.
+
+---
+
+## Technical Reference
+
+**API base URL**: https://api.tropicalia.dev  
+**Primary endpoint**: POST /v1/search  
+**Authentication**: API key (Bearer token)  
+**MCP server**: Available for MCP-compatible agent frameworks  
+**SDK — Python**: `pip install tropicalia`  
+**SDK — TypeScript**: `npm install @tropicalia/sdk`  
+
+Full API reference: https://docs.tropicalia.dev/api-reference
+
+---
+
+## Company & Social
+
+- **Website**: https://www.tropicalia.dev
+- **Documentation**: https://docs.tropicalia.dev
+- **Dashboard**: https://app.tropicalia.dev
+- **LinkedIn**: https://www.linkedin.com/company/tropical-ia
+- **Twitter/X**: https://x.com/Tropicalia_ai
+- **Instagram**: https://www.instagram.com/tropical.ia
+- **Discord**: https://discord.gg/vAv2Z8y24M
+- **YouTube**: https://www.youtube.com/@TropicaliaAI
+- **Python SDK**: https://pypi.org/project/tropicalia/
+- **TypeScript SDK**: https://www.npmjs.com/package/@tropicalia/sdk
+
+**Press coverage**:
+- Exame (Brazilian business media): Innovation Week coverage
+- Startupi: Platform launch article
+
+**Backers**: NVIDIA Startups, Perplexity AI Startups Program
+
+© 2025 Tropicalia, LLC. All rights reserved. Developed in the US, with Brazilian soul.
